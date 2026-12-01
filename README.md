@@ -1,12 +1,14 @@
 ## Hi, I'm Aki 👋
 
-IT Engineering student & co-founder at **AJ Vision Oy** from Finland.  
-Currently focusing on **cybersecurity**, **data centers**, and **Unity/C# game development**.
+### What I'm Working On
+- 🎓 Finishing my B.Eng. in Information Technology & preparing for data center specialization
+- 🛡️ Building practical defensive cybersecurity skills on TryHackMe
+- 🎮 Prototyping games in Unity with C#
+- 🏢 Running **AJ Vision Oy**
 
-
-### 🛡️ TryHackMe
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/AJVision.png)](https://tryhackme.com/p/AJVision)
-
-### 🌐 Links
-- Website: [ajvision.fi](https://www.ajvision.fi/)
-- TryHackMe: [tryhackme.com/p/AJVision](https://tryhackme.com/p/AJVision)
+### 🛠️ Tech & Profiles
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-AJVision-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14)](https://tryhackme.com/p/AJVision)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
+![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
